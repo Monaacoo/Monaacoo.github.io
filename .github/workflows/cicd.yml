@@ -1,0 +1,61 @@
+name: CI/CD com aprovação
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-test:
+    name: Build e Testes
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Teste - arquivos existem
+        run: |
+          test -f site/index.html
+          test -f site/css/style.css
+          test -f site/js/main.js
+          test -f site/files/curriculo-lucas-monaco-pt.pdf
+          test -f site/files/curriculo-lucas-monaco-en.pdf
+          test -f site/files/slides-sua-api-esta-segura-bhack-2026.pdf
+
+      - name: Teste - página tem título
+        run: grep -q "<title>" site/index.html
+
+      - name: Teste - nenhum telefone publicado
+        run: |
+          if grep -rEq "\(?[0-9]{2}\)? ?9?[0-9]{4}-[0-9]{4}" site/index.html; then
+            echo "Encontrei algo parecido com telefone no index.html"; exit 1
+          fi
+
+      - name: Empacotar site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  aprovacao:
+    name: Aprovação manual
+    needs: build-test
+    runs-on: ubuntu-latest
+    environment: Development
+    steps:
+      - run: echo "Aprovado por ${{ github.actor }}"
+
+  deploy:
+    name: Deploy no GitHub Pages
+    needs: aprovacao
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lucas Monaco | Application Security & Full Stack Developer</title>
+  <meta name="description" content="Lucas Monaco: Application Security, DevSecOps e Desenvolvimento Full Stack. Palestrante na BHack 2026.">
+  <meta name="theme-color" content="#0a0e13">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lucas Monaco | Application Security & Full Stack">
+  <meta property="og:description" content="Segurança de aplicações com base em desenvolvimento. Palestrante na BHack 2026.">
+  <meta property="og:image" content="img/og.png">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<a class="pular" href="#conteudo"><span lang="pt">Pular para o conteúdo</span><span lang="en">Skip to content</span></a>
+
+<!-- ================= TOPO ================= -->
+<header class="topo">
+  <div class="topo-in">
+    <a class="logo" href="#inicio" aria-label="Lucas Monaco"><span class="logo-sinal">~/</span>lucas.monaco</a>
+
+    <nav class="nav" id="nav">
+      <a href="#sobre"><span lang="pt">Sobre</span><span lang="en">About</span></a>
+      <a href="#palestra"><span lang="pt">Palestra</span><span lang="en">Talk</span></a>
+      <a href="#projetos"><span lang="pt">Projetos</span><span lang="en">Projects</span></a>
+      <a href="#experiencia"><span lang="pt">Experiência</span><span lang="en">Experience</span></a>
+      <a href="#contato"><span lang="pt">Contato</span><span lang="en">Contact</span></a>
+    </nav>
+
+    <div class="topo-acoes">
+      <button class="idioma" id="idiomaBtn" type="button" aria-label="Mudar idioma / Change language">
+        <span class="op-pt">PT</span><span class="op-en">EN</span>
+      </button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <!-- ================= INÍCIO ================= -->
+  <section class="hero" id="inicio">
+    <div class="hero-texto">
+      <p class="rotulo">$ whoami</p>
+      <h1>Lucas Monaco</h1>
+      <p class="hero-cargo">Full Stack <span class="sep">·</span> DevSecOps <span class="sep">·</span> Application Security</p>
+      <p class="hero-frase" lang="pt">Encontro e corrijo falhas de segurança no código, porque também escrevo esse código todos os dias.</p>
+      <p class="hero-frase" lang="en">I find and fix security flaws in code, because I also write that code every day.</p>
+
+      <div class="hero-botoes">
+        <a class="botao cheio" href="#palestra"><span lang="pt">Ver palestra</span><span lang="en">See my talk</span></a>
+        <a class="botao" href="files/curriculo-lucas-monaco-pt.pdf" download lang="pt">Baixar currículo</a>
+        <a class="botao" href="files/curriculo-lucas-monaco-en.pdf" download lang="en">Download résumé</a>
+      </div>
+
+      <div class="hero-links">
+        <a href="https://linkedin.com/in/lucas-monaco-dev" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/Monaacoo" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:lucasmonacowork@gmail.com">lucasmonacowork@gmail.com</a>
+      </div>
+    </div>
+
+    <!-- cena: terminal atrás e o Lucas em pixel art digitando na frente -->
+    <div class="cena">
+      <div class="terminal" aria-hidden="true">
+        <div class="terminal-barra"><i></i><i></i><i></i><span>~/lucas.monaco</span></div>
+        <div class="terminal-corpo" id="terminalCorpo">
+        <span class="ln"><span class="c">$</span> cat <span lang="pt">sobre-mim</span><span lang="en">about-me</span>.json</span>
+        <span class="ln">{</span>
+        <span class="ln">  <span class="k">"<span lang="pt">nome</span><span lang="en">name</span>"</span>: <span class="s">"Lucas Monaco"</span>,</span>
+        <span class="ln">  <span class="k">"<span lang="pt">foco</span><span lang="en">focus</span>"</span>: [</span>
+        <span class="ln">    <span class="s">"Full Stack"</span>,</span>
+        <span class="ln">    <span class="s">"Application Security"</span>,</span>
+        <span class="ln">    <span class="s">"DevSecOps"</span></span>
+        <span class="ln">  ],</span>
+        <span class="ln">  <span class="k">"<span lang="pt">formacao</span><span lang="en">education</span>"</span>: [</span>
+        <span class="ln">    <span class="s">"FATEC · <span lang="pt">Análise e Desenvolvimento de Sistemas</span><span lang="en">Systems Analysis &amp; Development</span>"</span>,</span>
+        <span class="ln">    <span class="s">"FIAP · <span lang="pt">Defesa Cibernética</span><span lang="en">Cyber Defense</span>"</span>,</span>
+        <span class="ln">    <span class="s">"CECyber · <span lang="pt">Pós AppSec e DevSecOps</span><span lang="en">Postgrad AppSec &amp; DevSecOps</span>"</span></span>
+        <span class="ln">  ],</span>
+        <span class="ln">  <span class="k">"<span lang="pt">palestra</span><span lang="en">talk</span>"</span>: <span class="s">"BHack 2026"</span>,</span>
+        <span class="ln">  <span class="k">"<span lang="pt">idiomas</span><span lang="en">languages</span>"</span>: [<span class="s">"PT"</span>, <span class="s">"EN (C1)"</span>, <span class="s">"IT"</span>],</span>
+        <span class="ln">  <span class="k">"<span lang="pt">disponivel</span><span lang="en">open_to_work</span>"</span>: <span class="bom">true</span></span>
+        <span class="ln">}</span>
+          <span class="ln"><span class="cursor">▍</span></span>
+        </div>
+      </div>
+      <div class="boneco" id="boneco" role="img" aria-label="Lucas em pixel art digitando no notebook" data-alt-pt="Lucas em pixel art digitando no notebook" data-alt-en="Pixel art Lucas typing on a laptop">
+        <svg class="pixel-lucas" viewBox="0 0 32 33" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges" aria-hidden="true"><g class=""><rect x="11" y="0" width="1" height="1" fill="#2a1c15"/><rect x="12" y="0" width="1" height="1" fill="#2a1c15"/><rect x="13" y="0" width="1" height="1" fill="#2a1c15"/><rect x="14" y="0" width="1" height="1" fill="#2a1c15"/><rect x="15" y="0" width="1" height="1" fill="#2a1c15"/><rect x="16" y="0" width="1" height="1" fill="#2a1c15"/><rect x="17" y="0" width="1" height="1" fill="#2a1c15"/><rect x="18" y="0" width="1" height="1" fill="#2a1c15"/><rect x="19" y="0" width="1" height="1" fill="#2a1c15"/><rect x="20" y="0" width="1" height="1" fill="#2a1c15"/><rect x="9" y="1" width="1" height="1" fill="#2a1c15"/><rect x="10" y="1" width="1" height="1" fill="#2a1c15"/><rect x="11" y="1" width="1" height="1" fill="#4a3226"/><rect x="12" y="1" width="1" height="1" fill="#4a3226"/><rect x="13" y="1" width="1" height="1" fill="#2a1c15"/><rect x="14" y="1" width="1" height="1" fill="#2a1c15"/><rect x="15" y="1" width="1" height="1" fill="#2a1c15"/><rect x="16" y="1" width="1" height="1" fill="#2a1c15"/><rect x="17" y="1" width="1" height="1" fill="#2a1c15"/><rect x="18" y="1" width="1" height="1" fill="#2a1c15"/><rect x="19" y="1" width="1" height="1" fill="#2a1c15"/><rect x="20" y="1" width="1" height="1" fill="#2a1c15"/><rect x="21" y="1" width="1" height="1" fill="#2a1c15"/><rect x="22" y="1" width="1" height="1" fill="#2a1c15"/><rect x="8" y="2" width="1" height="1" fill="#2a1c15"/><rect x="9" y="2" width="1" height="1" fill="#2a1c15"/><rect x="10" y="2" width="1" height="1" fill="#4a3226"/><rect x="11" y="2" width="1" height="1" fill="#4a3226"/><rect x="12" y="2" width="1" height="1" fill="#4a3226"/><rect x="13" y="2" width="1" height="1" fill="#2a1c15"/><rect x="14" y="2" width="1" height="1" fill="#2a1c15"/><rect x="15" y="2" width="1" height="1" fill="#2a1c15"/><rect x="16" y="2" width="1" height="1" fill="#2a1c15"/><rect x="17" y="2" width="1" height="1" fill="#2a1c15"/><rect x="18" y="2" width="1" height="1" fill="#2a1c15"/><rect x="19" y="2" width="1" height="1" fill="#2a1c15"/><rect x="20" y="2" width="1" height="1" fill="#2a1c15"/><rect x="21" y="2" width="1" height="1" fill="#2a1c15"/><rect x="22" y="2" width="1" height="1" fill="#2a1c15"/><rect x="23" y="2" width="1" height="1" fill="#2a1c15"/><rect x="8" y="3" width="1" height="1" fill="#2a1c15"/><rect x="9" y="3" width="1" height="1" fill="#2a1c15"/><rect x="10" y="3" width="1" height="1" fill="#2a1c15"/><rect x="11" y="3" width="1" height="1" fill="#2a1c15"/><rect x="12" y="3" width="1" height="1" fill="#2a1c15"/><rect x="13" y="3" width="1" height="1" fill="#2a1c15"/><rect x="14" y="3" width="1" height="1" fill="#2a1c15"/><rect x="15" y="3" width="1" height="1" fill="#2a1c15"/><rect x="16" y="3" width="1" height="1" fill="#2a1c15"/><rect x="17" y="3" width="1" height="1" fill="#2a1c15"/><rect x="18" y="3" width="1" height="1" fill="#2a1c15"/><rect x="19" y="3" width="1" height="1" fill="#2a1c15"/><rect x="20" y="3" width="1" height="1" fill="#2a1c15"/><rect x="21" y="3" width="1" height="1" fill="#2a1c15"/><rect x="22" y="3" width="1" height="1" fill="#2a1c15"/><rect x="23" y="3" width="1" height="1" fill="#2a1c15"/><rect x="8" y="4" width="1" height="1" fill="#2a1c15"/><rect x="9" y="4" width="1" height="1" fill="#2a1c15"/><rect x="10" y="4" width="1" height="1" fill="#e6b088"/><rect x="11" y="4" width="1" height="1" fill="#e6b088"/><rect x="12" y="4" width="1" height="1" fill="#e6b088"/><rect x="13" y="4" width="1" height="1" fill="#e6b088"/><rect x="14" y="4" width="1" height="1" fill="#e6b088"/><rect x="15" y="4" width="1" height="1" fill="#e6b088"/><rect x="16" y="4" width="1" height="1" fill="#e6b088"/><rect x="17" y="4" width="1" height="1" fill="#e6b088"/><rect x="18" y="4" width="1" height="1" fill="#e6b088"/><rect x="19" y="4" width="1" height="1" fill="#e6b088"/><rect x="20" y="4" width="1" height="1" fill="#e6b088"/><rect x="21" y="4" width="1" height="1" fill="#2a1c15"/><rect x="22" y="4" width="1" height="1" fill="#2a1c15"/><rect x="23" y="4" width="1" height="1" fill="#2a1c15"/><rect x="8" y="5" width="1" height="1" fill="#2a1c15"/><rect x="9" y="5" width="1" height="1" fill="#e6b088"/><rect x="10" y="5" width="1" height="1" fill="#e6b088"/><rect x="11" y="5" width="1" height="1" fill="#e6b088"/><rect x="12" y="5" width="1" height="1" fill="#e6b088"/><rect x="13" y="5" width="1" height="1" fill="#e6b088"/><rect x="14" y="5" width="1" height="1" fill="#e6b088"/><rect x="15" y="5" width="1" height="1" fill="#e6b088"/><rect x="16" y="5" width="1" height="1" fill="#e6b088"/><rect x="17" y="5" width="1" height="1" fill="#e6b088"/><rect x="18" y="5" width="1" height="1" fill="#e6b088"/><rect x="19" y="5" width="1" height="1" fill="#e6b088"/><rect x="20" y="5" width="1" height="1" fill="#e6b088"/><rect x="21" y="5" width="1" height="1" fill="#e6b088"/><rect x="22" y="5" width="1" height="1" fill="#c98f68"/><rect x="23" y="5" width="1" height="1" fill="#2a1c15"/><rect x="8" y="6" width="1" height="1" fill="#e6b088"/><rect x="9" y="6" width="1" height="1" fill="#e6b088"/><rect x="10" y="6" width="1" height="1" fill="#2a1c15"/><rect x="11" y="6" width="1" height="1" fill="#2a1c15"/><rect x="12" y="6" width="1" height="1" fill="#2a1c15"/><rect x="13" y="6" width="1" height="1" fill="#e6b088"/><rect x="14" y="6" width="1" height="1" fill="#e6b088"/><rect x="15" y="6" width="1" height="1" fill="#e6b088"/><rect x="16" y="6" width="1" height="1" fill="#e6b088"/><rect x="17" y="6" width="1" height="1" fill="#e6b088"/><rect x="18" y="6" width="1" height="1" fill="#e6b088"/><rect x="19" y="6" width="1" height="1" fill="#2a1c15"/><rect x="20" y="6" width="1" height="1" fill="#2a1c15"/><rect x="21" y="6" width="1" height="1" fill="#2a1c15"/><rect x="22" y="6" width="1" height="1" fill="#e6b088"/><rect x="23" y="6" width="1" height="1" fill="#c98f68"/><rect x="7" y="7" width="1" height="1" fill="#c98f68"/><rect x="8" y="7" width="1" height="1" fill="#e6b088"/><rect x="9" y="7" width="1" height="1" fill="#e6b088"/><rect x="10" y="7" width="1" height="1" fill="#e6b088"/><rect x="11" y="7" width="1" height="1" fill="#15181c"/><rect x="12" y="7" width="1" height="1" fill="#ffffff"/><rect x="13" y="7" width="1" height="1" fill="#e6b088"/><rect x="14" y="7" width="1" height="1" fill="#e6b088"/><rect x="15" y="7" width="1" height="1" fill="#e6b088"/><rect x="16" y="7" width="1" height="1" fill="#e6b088"/><rect x="17" y="7" width="1" height="1" fill="#e6b088"/><rect x="18" y="7" width="1" height="1" fill="#e6b088"/><rect x="19" y="7" width="1" height="1" fill="#15181c"/><rect x="20" y="7" width="1" height="1" fill="#ffffff"/><rect x="21" y="7" width="1" height="1" fill="#e6b088"/><rect x="22" y="7" width="1" height="1" fill="#e6b088"/><rect x="23" y="7" width="1" height="1" fill="#c98f68"/><rect x="24" y="7" width="1" height="1" fill="#c98f68"/><rect x="7" y="8" width="1" height="1" fill="#c98f68"/><rect x="8" y="8" width="1" height="1" fill="#e6b088"/><rect x="9" y="8" width="1" height="1" fill="#e6b088"/><rect x="10" y="8" width="1" height="1" fill="#e6b088"/><rect x="11" y="8" width="1" height="1" fill="#15181c"/><rect x="12" y="8" width="1" height="1" fill="#15181c"/><rect x="13" y="8" width="1" height="1" fill="#e6b088"/><rect x="14" y="8" width="1" height="1" fill="#e6b088"/><rect x="15" y="8" width="1" height="1" fill="#e6b088"/><rect x="16" y="8" width="1" height="1" fill="#e6b088"/><rect x="17" y="8" width="1" height="1" fill="#e6b088"/><rect x="18" y="8" width="1" height="1" fill="#e6b088"/><rect x="19" y="8" width="1" height="1" fill="#15181c"/><rect x="20" y="8" width="1" height="1" fill="#15181c"/><rect x="21" y="8" width="1" height="1" fill="#e6b088"/><rect x="22" y="8" width="1" height="1" fill="#e6b088"/><rect x="23" y="8" width="1" height="1" fill="#c98f68"/><rect x="24" y="8" width="1" height="1" fill="#c98f68"/><rect x="8" y="9" width="1" height="1" fill="#e6b088"/><rect x="9" y="9" width="1" height="1" fill="#e6b088"/><rect x="10" y="9" width="1" height="1" fill="#e6b088"/><rect x="11" y="9" width="1" height="1" fill="#e6b088"/><rect x="12" y="9" width="1" height="1" fill="#e6b088"/><rect x="13" y="9" width="1" height="1" fill="#e6b088"/><rect x="14" y="9" width="1" height="1" fill="#e6b088"/><rect x="15" y="9" width="1" height="1" fill="#c98f68"/><rect x="16" y="9" width="1" height="1" fill="#c98f68"/><rect x="17" y="9" width="1" height="1" fill="#e6b088"/><rect x="18" y="9" width="1" height="1" fill="#e6b088"/><rect x="19" y="9" width="1" height="1" fill="#e6b088"/><rect x="20" y="9" width="1" height="1" fill="#e6b088"/><rect x="21" y="9" width="1" height="1" fill="#e6b088"/><rect x="22" y="9" width="1" height="1" fill="#e6b088"/><rect x="23" y="9" width="1" height="1" fill="#c98f68"/><rect x="8" y="10" width="1" height="1" fill="#e6b088"/><rect x="9" y="10" width="1" height="1" fill="#e6b088"/><rect x="10" y="10" width="1" height="1" fill="#e6b088"/><rect x="11" y="10" width="1" height="1" fill="#e6b088"/><rect x="12" y="10" width="1" height="1" fill="#e6b088"/><rect x="13" y="10" width="1" height="1" fill="#2a1c15"/><rect x="14" y="10" width="1" height="1" fill="#2a1c15"/><rect x="15" y="10" width="1" height="1" fill="#2a1c15"/><rect x="16" y="10" width="1" height="1" fill="#2a1c15"/><rect x="17" y="10" width="1" height="1" fill="#2a1c15"/><rect x="18" y="10" width="1" height="1" fill="#2a1c15"/><rect x="19" y="10" width="1" height="1" fill="#e6b088"/><rect x="20" y="10" width="1" height="1" fill="#e6b088"/><rect x="21" y="10" width="1" height="1" fill="#e6b088"/><rect x="22" y="10" width="1" height="1" fill="#e6b088"/><rect x="23" y="10" width="1" height="1" fill="#c98f68"/><rect x="8" y="11" width="1" height="1" fill="#e6b088"/><rect x="9" y="11" width="1" height="1" fill="#e6b088"/><rect x="10" y="11" width="1" height="1" fill="#e6b088"/><rect x="11" y="11" width="1" height="1" fill="#e6b088"/><rect x="12" y="11" width="1" height="1" fill="#e6b088"/><rect x="13" y="11" width="1" height="1" fill="#e6b088"/><rect x="14" y="11" width="1" height="1" fill="#b0614f"/><rect x="15" y="11" width="1" height="1" fill="#b0614f"/><rect x="16" y="11" width="1" height="1" fill="#b0614f"/><rect x="17" y="11" width="1" height="1" fill="#b0614f"/><rect x="18" y="11" width="1" height="1" fill="#e6b088"/><rect x="19" y="11" width="1" height="1" fill="#e6b088"/><rect x="20" y="11" width="1" height="1" fill="#e6b088"/><rect x="21" y="11" width="1" height="1" fill="#e6b088"/><rect x="22" y="11" width="1" height="1" fill="#e6b088"/><rect x="23" y="11" width="1" height="1" fill="#c98f68"/><rect x="9" y="12" width="1" height="1" fill="#c98f68"/><rect x="10" y="12" width="1" height="1" fill="#e6b088"/><rect x="11" y="12" width="1" height="1" fill="#e6b088"/><rect x="12" y="12" width="1" height="1" fill="#e6b088"/><rect x="13" y="12" width="1" height="1" fill="#e6b088"/><rect x="14" y="12" width="1" height="1" fill="#e6b088"/><rect x="15" y="12" width="1" height="1" fill="#e6b088"/><rect x="16" y="12" width="1" height="1" fill="#e6b088"/><rect x="17" y="12" width="1" height="1" fill="#e6b088"/><rect x="18" y="12" width="1" height="1" fill="#e6b088"/><rect x="19" y="12" width="1" height="1" fill="#e6b088"/><rect x="20" y="12" width="1" height="1" fill="#e6b088"/><rect x="21" y="12" width="1" height="1" fill="#e6b088"/><rect x="22" y="12" width="1" height="1" fill="#c98f68"/><rect x="10" y="13" width="1" height="1" fill="#c98f68"/><rect x="11" y="13" width="1" height="1" fill="#c98f68"/><rect x="12" y="13" width="1" height="1" fill="#e6b088"/><rect x="13" y="13" width="1" height="1" fill="#e6b088"/><rect x="14" y="13" width="1" height="1" fill="#e6b088"/><rect x="15" y="13" width="1" height="1" fill="#e6b088"/><rect x="16" y="13" width="1" height="1" fill="#e6b088"/><rect x="17" y="13" width="1" height="1" fill="#e6b088"/><rect x="18" y="13" width="1" height="1" fill="#e6b088"/><rect x="19" y="13" width="1" height="1" fill="#e6b088"/><rect x="20" y="13" width="1" height="1" fill="#c98f68"/><rect x="21" y="13" width="1" height="1" fill="#c98f68"/><rect x="13" y="14" width="1" height="1" fill="#c98f68"/><rect x="14" y="14" width="1" height="1" fill="#e6b088"/><rect x="15" y="14" width="1" height="1" fill="#e6b088"/><rect x="16" y="14" width="1" height="1" fill="#e6b088"/><rect x="17" y="14" width="1" height="1" fill="#e6b088"/><rect x="18" y="14" width="1" height="1" fill="#c98f68"/><rect x="12" y="15" width="1" height="1" fill="#f2f4f6"/><rect x="13" y="15" width="1" height="1" fill="#f2f4f6"/><rect x="14" y="15" width="1" height="1" fill="#c98f68"/><rect x="15" y="15" width="1" height="1" fill="#e6b088"/><rect x="16" y="15" width="1" height="1" fill="#e6b088"/><rect x="17" y="15" width="1" height="1" fill="#c98f68"/><rect x="18" y="15" width="1" height="1" fill="#f2f4f6"/><rect x="19" y="15" width="1" height="1" fill="#f2f4f6"/><rect x="5" y="16" width="1" height="1" fill="#c9d2da"/><rect x="6" y="16" width="1" height="1" fill="#f2f4f6"/><rect x="7" y="16" width="1" height="1" fill="#f2f4f6"/><rect x="8" y="16" width="1" height="1" fill="#f2f4f6"/><rect x="9" y="16" width="1" height="1" fill="#f2f4f6"/><rect x="10" y="16" width="1" height="1" fill="#f2f4f6"/><rect x="11" y="16" width="1" height="1" fill="#f2f4f6"/><rect x="12" y="16" width="1" height="1" fill="#2dd4bf"/><rect x="13" y="16" width="1" height="1" fill="#f2f4f6"/><rect x="14" y="16" width="1" height="1" fill="#f2f4f6"/><rect x="15" y="16" width="1" height="1" fill="#f2f4f6"/><rect x="16" y="16" width="1" height="1" fill="#f2f4f6"/><rect x="17" y="16" width="1" height="1" fill="#f2f4f6"/><rect x="18" y="16" width="1" height="1" fill="#f2f4f6"/><rect x="19" y="16" width="1" height="1" fill="#2dd4bf"/><rect x="20" y="16" width="1" height="1" fill="#f2f4f6"/><rect x="21" y="16" width="1" height="1" fill="#f2f4f6"/><rect x="22" y="16" width="1" height="1" fill="#f2f4f6"/><rect x="23" y="16" width="1" height="1" fill="#f2f4f6"/><rect x="24" y="16" width="1" height="1" fill="#f2f4f6"/><rect x="25" y="16" width="1" height="1" fill="#f2f4f6"/><rect x="26" y="16" width="1" height="1" fill="#c9d2da"/><rect x="4" y="17" width="1" height="1" fill="#c9d2da"/><rect x="5" y="17" width="1" height="1" fill="#f2f4f6"/><rect x="6" y="17" width="1" height="1" fill="#f2f4f6"/><rect x="7" y="17" width="1" height="1" fill="#f2f4f6"/><rect x="8" y="17" width="1" height="1" fill="#f2f4f6"/><rect x="9" y="17" width="1" height="1" fill="#f2f4f6"/><rect x="10" y="17" width="1" height="1" fill="#f2f4f6"/><rect x="11" y="17" width="1" height="1" fill="#f2f4f6"/><rect x="12" y="17" width="1" height="1" fill="#2dd4bf"/><rect x="13" y="17" width="1" height="1" fill="#f2f4f6"/><rect x="14" y="17" width="1" height="1" fill="#f2f4f6"/><rect x="15" y="17" width="1" height="1" fill="#f2f4f6"/><rect x="16" y="17" width="1" height="1" fill="#f2f4f6"/><rect x="17" y="17" width="1" height="1" fill="#f2f4f6"/><rect x="18" y="17" width="1" height="1" fill="#f2f4f6"/><rect x="19" y="17" width="1" height="1" fill="#2dd4bf"/><rect x="20" y="17" width="1" height="1" fill="#f2f4f6"/><rect x="21" y="17" width="1" height="1" fill="#f2f4f6"/><rect x="22" y="17" width="1" height="1" fill="#f2f4f6"/><rect x="23" y="17" width="1" height="1" fill="#f2f4f6"/><rect x="24" y="17" width="1" height="1" fill="#f2f4f6"/><rect x="25" y="17" width="1" height="1" fill="#f2f4f6"/><rect x="26" y="17" width="1" height="1" fill="#f2f4f6"/><rect x="27" y="17" width="1" height="1" fill="#c9d2da"/><rect x="4" y="18" width="1" height="1" fill="#c9d2da"/><rect x="5" y="18" width="1" height="1" fill="#f2f4f6"/><rect x="6" y="18" width="1" height="1" fill="#f2f4f6"/><rect x="7" y="18" width="1" height="1" fill="#f2f4f6"/><rect x="8" y="18" width="1" height="1" fill="#f2f4f6"/><rect x="9" y="18" width="1" height="1" fill="#f2f4f6"/><rect x="10" y="18" width="1" height="1" fill="#f2f4f6"/><rect x="11" y="18" width="1" height="1" fill="#f2f4f6"/><rect x="12" y="18" width="1" height="1" fill="#f2f4f6"/><rect x="13" y="18" width="1" height="1" fill="#2dd4bf"/><rect x="14" y="18" width="1" height="1" fill="#f2f4f6"/><rect x="15" y="18" width="1" height="1" fill="#f2f4f6"/><rect x="16" y="18" width="1" height="1" fill="#f2f4f6"/><rect x="17" y="18" width="1" height="1" fill="#f2f4f6"/><rect x="18" y="18" width="1" height="1" fill="#2dd4bf"/><rect x="19" y="18" width="1" height="1" fill="#f2f4f6"/><rect x="20" y="18" width="1" height="1" fill="#f2f4f6"/><rect x="21" y="18" width="1" height="1" fill="#f2f4f6"/><rect x="22" y="18" width="1" height="1" fill="#f2f4f6"/><rect x="23" y="18" width="1" height="1" fill="#f2f4f6"/><rect x="24" y="18" width="1" height="1" fill="#f2f4f6"/><rect x="25" y="18" width="1" height="1" fill="#f2f4f6"/><rect x="26" y="18" width="1" height="1" fill="#f2f4f6"/><rect x="27" y="18" width="1" height="1" fill="#c9d2da"/><rect x="4" y="19" width="1" height="1" fill="#c9d2da"/><rect x="5" y="19" width="1" height="1" fill="#f2f4f6"/><rect x="6" y="19" width="1" height="1" fill="#f2f4f6"/><rect x="7" y="19" width="1" height="1" fill="#f2f4f6"/><rect x="8" y="19" width="1" height="1" fill="#f2f4f6"/><rect x="9" y="19" width="1" height="1" fill="#f2f4f6"/><rect x="10" y="19" width="1" height="1" fill="#f2f4f6"/><rect x="11" y="19" width="1" height="1" fill="#f2f4f6"/><rect x="12" y="19" width="1" height="1" fill="#f2f4f6"/><rect x="13" y="19" width="1" height="1" fill="#f2f4f6"/><rect x="14" y="19" width="1" height="1" fill="#2dd4bf"/><rect x="15" y="19" width="1" height="1" fill="#f2f4f6"/><rect x="16" y="19" width="1" height="1" fill="#f2f4f6"/><rect x="17" y="19" width="1" height="1" fill="#2dd4bf"/><rect x="18" y="19" width="1" height="1" fill="#f2f4f6"/><rect x="19" y="19" width="1" height="1" fill="#f2f4f6"/><rect x="20" y="19" width="1" height="1" fill="#f2f4f6"/><rect x="21" y="19" width="1" height="1" fill="#f2f4f6"/><rect x="22" y="19" width="1" height="1" fill="#f2f4f6"/><rect x="23" y="19" width="1" height="1" fill="#f2f4f6"/><rect x="24" y="19" width="1" height="1" fill="#f2f4f6"/><rect x="25" y="19" width="1" height="1" fill="#f2f4f6"/><rect x="26" y="19" width="1" height="1" fill="#f2f4f6"/><rect x="27" y="19" width="1" height="1" fill="#c9d2da"/><rect x="4" y="20" width="1" height="1" fill="#c9d2da"/><rect x="5" y="20" width="1" height="1" fill="#f2f4f6"/><rect x="6" y="20" width="1" height="1" fill="#f2f4f6"/><rect x="7" y="20" width="1" height="1" fill="#f2f4f6"/><rect x="8" y="20" width="1" height="1" fill="#f2f4f6"/><rect x="9" y="20" width="1" height="1" fill="#f2f4f6"/><rect x="10" y="20" width="1" height="1" fill="#f2f4f6"/><rect x="11" y="20" width="1" height="1" fill="#f2f4f6"/><rect x="12" y="20" width="1" height="1" fill="#f2f4f6"/><rect x="13" y="20" width="1" height="1" fill="#f2f4f6"/><rect x="14" y="20" width="1" height="1" fill="#f2f4f6"/><rect x="15" y="20" width="1" height="1" fill="#2dd4bf"/><rect x="16" y="20" width="1" height="1" fill="#2dd4bf"/><rect x="17" y="20" width="1" height="1" fill="#f2f4f6"/><rect x="18" y="20" width="1" height="1" fill="#f2f4f6"/><rect x="19" y="20" width="1" height="1" fill="#f2f4f6"/><rect x="20" y="20" width="1" height="1" fill="#f2f4f6"/><rect x="21" y="20" width="1" height="1" fill="#f2f4f6"/><rect x="22" y="20" width="1" height="1" fill="#f2f4f6"/><rect x="23" y="20" width="1" height="1" fill="#f2f4f6"/><rect x="24" y="20" width="1" height="1" fill="#f2f4f6"/><rect x="25" y="20" width="1" height="1" fill="#f2f4f6"/><rect x="26" y="20" width="1" height="1" fill="#f2f4f6"/><rect x="27" y="20" width="1" height="1" fill="#c9d2da"/><rect x="4" y="21" width="1" height="1" fill="#c9d2da"/><rect x="5" y="21" width="1" height="1" fill="#f2f4f6"/><rect x="6" y="21" width="1" height="1" fill="#f2f4f6"/><rect x="7" y="21" width="1" height="1" fill="#f2f4f6"/><rect x="8" y="21" width="1" height="1" fill="#f2f4f6"/><rect x="9" y="21" width="1" height="1" fill="#f2f4f6"/><rect x="10" y="21" width="1" height="1" fill="#f2f4f6"/><rect x="11" y="21" width="1" height="1" fill="#f2f4f6"/><rect x="12" y="21" width="1" height="1" fill="#f2f4f6"/><rect x="13" y="21" width="1" height="1" fill="#f2f4f6"/><rect x="14" y="21" width="1" height="1" fill="#93a1b0"/><rect x="15" y="21" width="1" height="1" fill="#93a1b0"/><rect x="16" y="21" width="1" height="1" fill="#93a1b0"/><rect x="17" y="21" width="1" height="1" fill="#93a1b0"/><rect x="18" y="21" width="1" height="1" fill="#f2f4f6"/><rect x="19" y="21" width="1" height="1" fill="#f2f4f6"/><rect x="20" y="21" width="1" height="1" fill="#f2f4f6"/><rect x="21" y="21" width="1" height="1" fill="#f2f4f6"/><rect x="22" y="21" width="1" height="1" fill="#f2f4f6"/><rect x="23" y="21" width="1" height="1" fill="#f2f4f6"/><rect x="24" y="21" width="1" height="1" fill="#f2f4f6"/><rect x="25" y="21" width="1" height="1" fill="#f2f4f6"/><rect x="26" y="21" width="1" height="1" fill="#f2f4f6"/><rect x="27" y="21" width="1" height="1" fill="#c9d2da"/><rect x="5" y="22" width="1" height="1" fill="#2c3846"/><rect x="6" y="22" width="1" height="1" fill="#2c3846"/><rect x="7" y="22" width="1" height="1" fill="#2c3846"/><rect x="8" y="22" width="1" height="1" fill="#2c3846"/><rect x="9" y="22" width="1" height="1" fill="#2c3846"/><rect x="10" y="22" width="1" height="1" fill="#2c3846"/><rect x="11" y="22" width="1" height="1" fill="#2c3846"/><rect x="12" y="22" width="1" height="1" fill="#2c3846"/><rect x="13" y="22" width="1" height="1" fill="#2c3846"/><rect x="14" y="22" width="1" height="1" fill="#2c3846"/><rect x="15" y="22" width="1" height="1" fill="#2c3846"/><rect x="16" y="22" width="1" height="1" fill="#2c3846"/><rect x="17" y="22" width="1" height="1" fill="#2c3846"/><rect x="18" y="22" width="1" height="1" fill="#2c3846"/><rect x="19" y="22" width="1" height="1" fill="#2c3846"/><rect x="20" y="22" width="1" height="1" fill="#2c3846"/><rect x="21" y="22" width="1" height="1" fill="#2c3846"/><rect x="22" y="22" width="1" height="1" fill="#2c3846"/><rect x="23" y="22" width="1" height="1" fill="#2c3846"/><rect x="24" y="22" width="1" height="1" fill="#2c3846"/><rect x="25" y="22" width="1" height="1" fill="#2c3846"/><rect x="26" y="22" width="1" height="1" fill="#2c3846"/><rect x="5" y="23" width="1" height="1" fill="#2c3846"/><rect x="6" y="23" width="1" height="1" fill="#1b232c"/><rect x="7" y="23" width="1" height="1" fill="#1b232c"/><rect x="8" y="23" width="1" height="1" fill="#1b232c"/><rect x="9" y="23" width="1" height="1" fill="#1b232c"/><rect x="10" y="23" width="1" height="1" fill="#1b232c"/><rect x="11" y="23" width="1" height="1" fill="#1b232c"/><rect x="12" y="23" width="1" height="1" fill="#1b232c"/><rect x="13" y="23" width="1" height="1" fill="#1b232c"/><rect x="14" y="23" width="1" height="1" fill="#1b232c"/><rect x="15" y="23" width="1" height="1" fill="#1b232c"/><rect x="16" y="23" width="1" height="1" fill="#1b232c"/><rect x="17" y="23" width="1" height="1" fill="#1b232c"/><rect x="18" y="23" width="1" height="1" fill="#1b232c"/><rect x="19" y="23" width="1" height="1" fill="#1b232c"/><rect x="20" y="23" width="1" height="1" fill="#1b232c"/><rect x="21" y="23" width="1" height="1" fill="#1b232c"/><rect x="22" y="23" width="1" height="1" fill="#1b232c"/><rect x="23" y="23" width="1" height="1" fill="#1b232c"/><rect x="24" y="23" width="1" height="1" fill="#1b232c"/><rect x="25" y="23" width="1" height="1" fill="#1b232c"/><rect x="26" y="23" width="1" height="1" fill="#2c3846"/><rect x="5" y="24" width="1" height="1" fill="#2c3846"/><rect x="6" y="24" width="1" height="1" fill="#1b232c"/><rect x="7" y="24" width="1" height="1" fill="#1b232c"/><rect x="8" y="24" width="1" height="1" fill="#1b232c"/><rect x="9" y="24" width="1" height="1" fill="#1b232c"/><rect x="10" y="24" width="1" height="1" fill="#1b232c"/><rect x="11" y="24" width="1" height="1" fill="#1b232c"/><rect x="12" y="24" width="1" height="1" fill="#1b232c"/><rect x="13" y="24" width="1" height="1" fill="#1b232c"/><rect x="14" y="24" width="1" height="1" fill="#1b232c"/><rect x="15" y="24" width="1" height="1" fill="#1b232c"/><rect x="16" y="24" width="1" height="1" fill="#1b232c"/><rect x="17" y="24" width="1" height="1" fill="#1b232c"/><rect x="18" y="24" width="1" height="1" fill="#1b232c"/><rect x="19" y="24" width="1" height="1" fill="#1b232c"/><rect x="20" y="24" width="1" height="1" fill="#1b232c"/><rect x="21" y="24" width="1" height="1" fill="#1b232c"/><rect x="22" y="24" width="1" height="1" fill="#1b232c"/><rect x="23" y="24" width="1" height="1" fill="#1b232c"/><rect x="24" y="24" width="1" height="1" fill="#1b232c"/><rect x="25" y="24" width="1" height="1" fill="#1b232c"/><rect x="26" y="24" width="1" height="1" fill="#2c3846"/><rect x="5" y="25" width="1" height="1" fill="#2c3846"/><rect x="6" y="25" width="1" height="1" fill="#1b232c"/><rect x="7" y="25" width="1" height="1" fill="#1b232c"/><rect x="8" y="25" width="1" height="1" fill="#1b232c"/><rect x="9" y="25" width="1" height="1" fill="#1b232c"/><rect x="10" y="25" width="1" height="1" fill="#1b232c"/><rect x="11" y="25" width="1" height="1" fill="#1b232c"/><rect x="12" y="25" width="1" height="1" fill="#1b232c"/><rect x="13" y="25" width="1" height="1" fill="#1b232c"/><rect x="14" y="25" width="1" height="1" fill="#2dd4bf"/><rect x="15" y="25" width="1" height="1" fill="#1b232c"/><rect x="16" y="25" width="1" height="1" fill="#1b232c"/><rect x="17" y="25" width="1" height="1" fill="#1b232c"/><rect x="18" y="25" width="1" height="1" fill="#2dd4bf"/><rect x="19" y="25" width="1" height="1" fill="#1b232c"/><rect x="20" y="25" width="1" height="1" fill="#1b232c"/><rect x="21" y="25" width="1" height="1" fill="#1b232c"/><rect x="22" y="25" width="1" height="1" fill="#1b232c"/><rect x="23" y="25" width="1" height="1" fill="#1b232c"/><rect x="24" y="25" width="1" height="1" fill="#1b232c"/><rect x="25" y="25" width="1" height="1" fill="#1b232c"/><rect x="26" y="25" width="1" height="1" fill="#2c3846"/><rect x="5" y="26" width="1" height="1" fill="#2c3846"/><rect x="6" y="26" width="1" height="1" fill="#1b232c"/><rect x="7" y="26" width="1" height="1" fill="#1b232c"/><rect x="8" y="26" width="1" height="1" fill="#1b232c"/><rect x="9" y="26" width="1" height="1" fill="#1b232c"/><rect x="10" y="26" width="1" height="1" fill="#1b232c"/><rect x="11" y="26" width="1" height="1" fill="#1b232c"/><rect x="12" y="26" width="1" height="1" fill="#1b232c"/><rect x="13" y="26" width="1" height="1" fill="#2dd4bf"/><rect x="14" y="26" width="1" height="1" fill="#1b232c"/><rect x="15" y="26" width="1" height="1" fill="#1b232c"/><rect x="16" y="26" width="1" height="1" fill="#1b232c"/><rect x="17" y="26" width="1" height="1" fill="#2dd4bf"/><rect x="18" y="26" width="1" height="1" fill="#1b232c"/><rect x="19" y="26" width="1" height="1" fill="#2dd4bf"/><rect x="20" y="26" width="1" height="1" fill="#1b232c"/><rect x="21" y="26" width="1" height="1" fill="#1b232c"/><rect x="22" y="26" width="1" height="1" fill="#1b232c"/><rect x="23" y="26" width="1" height="1" fill="#1b232c"/><rect x="24" y="26" width="1" height="1" fill="#1b232c"/><rect x="25" y="26" width="1" height="1" fill="#1b232c"/><rect x="26" y="26" width="1" height="1" fill="#2c3846"/><rect x="5" y="27" width="1" height="1" fill="#2c3846"/><rect x="6" y="27" width="1" height="1" fill="#1b232c"/><rect x="7" y="27" width="1" height="1" fill="#1b232c"/><rect x="8" y="27" width="1" height="1" fill="#1b232c"/><rect x="9" y="27" width="1" height="1" fill="#1b232c"/><rect x="10" y="27" width="1" height="1" fill="#1b232c"/><rect x="11" y="27" width="1" height="1" fill="#1b232c"/><rect x="12" y="27" width="1" height="1" fill="#2dd4bf"/><rect x="13" y="27" width="1" height="1" fill="#1b232c"/><rect x="14" y="27" width="1" height="1" fill="#1b232c"/><rect x="15" y="27" width="1" height="1" fill="#1b232c"/><rect x="16" y="27" width="1" height="1" fill="#1b232c"/><rect x="17" y="27" width="1" height="1" fill="#2dd4bf"/><rect x="18" y="27" width="1" height="1" fill="#1b232c"/><rect x="19" y="27" width="1" height="1" fill="#1b232c"/><rect x="20" y="27" width="1" height="1" fill="#2dd4bf"/><rect x="21" y="27" width="1" height="1" fill="#1b232c"/><rect x="22" y="27" width="1" height="1" fill="#1b232c"/><rect x="23" y="27" width="1" height="1" fill="#1b232c"/><rect x="24" y="27" width="1" height="1" fill="#1b232c"/><rect x="25" y="27" width="1" height="1" fill="#1b232c"/><rect x="26" y="27" width="1" height="1" fill="#2c3846"/><rect x="5" y="28" width="1" height="1" fill="#2c3846"/><rect x="6" y="28" width="1" height="1" fill="#1b232c"/><rect x="7" y="28" width="1" height="1" fill="#1b232c"/><rect x="8" y="28" width="1" height="1" fill="#1b232c"/><rect x="9" y="28" width="1" height="1" fill="#1b232c"/><rect x="10" y="28" width="1" height="1" fill="#1b232c"/><rect x="11" y="28" width="1" height="1" fill="#1b232c"/><rect x="12" y="28" width="1" height="1" fill="#1b232c"/><rect x="13" y="28" width="1" height="1" fill="#2dd4bf"/><rect x="14" y="28" width="1" height="1" fill="#1b232c"/><rect x="15" y="28" width="1" height="1" fill="#1b232c"/><rect x="16" y="28" width="1" height="1" fill="#2dd4bf"/><rect x="17" y="28" width="1" height="1" fill="#1b232c"/><rect x="18" y="28" width="1" height="1" fill="#1b232c"/><rect x="19" y="28" width="1" height="1" fill="#2dd4bf"/><rect x="20" y="28" width="1" height="1" fill="#1b232c"/><rect x="21" y="28" width="1" height="1" fill="#1b232c"/><rect x="22" y="28" width="1" height="1" fill="#1b232c"/><rect x="23" y="28" width="1" height="1" fill="#1b232c"/><rect x="24" y="28" width="1" height="1" fill="#1b232c"/><rect x="25" y="28" width="1" height="1" fill="#1b232c"/><rect x="26" y="28" width="1" height="1" fill="#2c3846"/><rect x="5" y="29" width="1" height="1" fill="#2c3846"/><rect x="6" y="29" width="1" height="1" fill="#1b232c"/><rect x="7" y="29" width="1" height="1" fill="#1b232c"/><rect x="8" y="29" width="1" height="1" fill="#1b232c"/><rect x="9" y="29" width="1" height="1" fill="#1b232c"/><rect x="10" y="29" width="1" height="1" fill="#1b232c"/><rect x="11" y="29" width="1" height="1" fill="#1b232c"/><rect x="12" y="29" width="1" height="1" fill="#1b232c"/><rect x="13" y="29" width="1" height="1" fill="#1b232c"/><rect x="14" y="29" width="1" height="1" fill="#2dd4bf"/><rect x="15" y="29" width="1" height="1" fill="#1b232c"/><rect x="16" y="29" width="1" height="1" fill="#2dd4bf"/><rect x="17" y="29" width="1" height="1" fill="#1b232c"/><rect x="18" y="29" width="1" height="1" fill="#1b232c"/><rect x="19" y="29" width="1" height="1" fill="#1b232c"/><rect x="20" y="29" width="1" height="1" fill="#1b232c"/><rect x="21" y="29" width="1" height="1" fill="#1b232c"/><rect x="22" y="29" width="1" height="1" fill="#1b232c"/><rect x="23" y="29" width="1" height="1" fill="#1b232c"/><rect x="24" y="29" width="1" height="1" fill="#1b232c"/><rect x="25" y="29" width="1" height="1" fill="#1b232c"/><rect x="26" y="29" width="1" height="1" fill="#2c3846"/><rect x="5" y="30" width="1" height="1" fill="#2c3846"/><rect x="6" y="30" width="1" height="1" fill="#1b232c"/><rect x="7" y="30" width="1" height="1" fill="#1b232c"/><rect x="8" y="30" width="1" height="1" fill="#1b232c"/><rect x="9" y="30" width="1" height="1" fill="#1b232c"/><rect x="10" y="30" width="1" height="1" fill="#1b232c"/><rect x="11" y="30" width="1" height="1" fill="#1b232c"/><rect x="12" y="30" width="1" height="1" fill="#1b232c"/><rect x="13" y="30" width="1" height="1" fill="#1b232c"/><rect x="14" y="30" width="1" height="1" fill="#1b232c"/><rect x="15" y="30" width="1" height="1" fill="#1b232c"/><rect x="16" y="30" width="1" height="1" fill="#1b232c"/><rect x="17" y="30" width="1" height="1" fill="#1b232c"/><rect x="18" y="30" width="1" height="1" fill="#1b232c"/><rect x="19" y="30" width="1" height="1" fill="#1b232c"/><rect x="20" y="30" width="1" height="1" fill="#1b232c"/><rect x="21" y="30" width="1" height="1" fill="#1b232c"/><rect x="22" y="30" width="1" height="1" fill="#1b232c"/><rect x="23" y="30" width="1" height="1" fill="#1b232c"/><rect x="24" y="30" width="1" height="1" fill="#1b232c"/><rect x="25" y="30" width="1" height="1" fill="#1b232c"/><rect x="26" y="30" width="1" height="1" fill="#2c3846"/><rect x="2" y="31" width="1" height="1" fill="#33404e"/><rect x="3" y="31" width="1" height="1" fill="#33404e"/><rect x="4" y="31" width="1" height="1" fill="#33404e"/><rect x="5" y="31" width="1" height="1" fill="#33404e"/><rect x="6" y="31" width="1" height="1" fill="#33404e"/><rect x="7" y="31" width="1" height="1" fill="#33404e"/><rect x="8" y="31" width="1" height="1" fill="#33404e"/><rect x="9" y="31" width="1" height="1" fill="#33404e"/><rect x="10" y="31" width="1" height="1" fill="#33404e"/><rect x="11" y="31" width="1" height="1" fill="#33404e"/><rect x="12" y="31" width="1" height="1" fill="#33404e"/><rect x="13" y="31" width="1" height="1" fill="#33404e"/><rect x="14" y="31" width="1" height="1" fill="#33404e"/><rect x="15" y="31" width="1" height="1" fill="#33404e"/><rect x="16" y="31" width="1" height="1" fill="#33404e"/><rect x="17" y="31" width="1" height="1" fill="#33404e"/><rect x="18" y="31" width="1" height="1" fill="#33404e"/><rect x="19" y="31" width="1" height="1" fill="#33404e"/><rect x="20" y="31" width="1" height="1" fill="#33404e"/><rect x="21" y="31" width="1" height="1" fill="#33404e"/><rect x="22" y="31" width="1" height="1" fill="#33404e"/><rect x="23" y="31" width="1" height="1" fill="#33404e"/><rect x="24" y="31" width="1" height="1" fill="#33404e"/><rect x="25" y="31" width="1" height="1" fill="#33404e"/><rect x="26" y="31" width="1" height="1" fill="#33404e"/><rect x="27" y="31" width="1" height="1" fill="#33404e"/><rect x="28" y="31" width="1" height="1" fill="#33404e"/><rect x="29" y="31" width="1" height="1" fill="#33404e"/><rect x="2" y="32" width="1" height="1" fill="#26303b"/><rect x="3" y="32" width="1" height="1" fill="#26303b"/><rect x="4" y="32" width="1" height="1" fill="#26303b"/><rect x="5" y="32" width="1" height="1" fill="#26303b"/><rect x="6" y="32" width="1" height="1" fill="#26303b"/><rect x="7" y="32" width="1" height="1" fill="#26303b"/><rect x="8" y="32" width="1" height="1" fill="#26303b"/><rect x="9" y="32" width="1" height="1" fill="#26303b"/><rect x="10" y="32" width="1" height="1" fill="#26303b"/><rect x="11" y="32" width="1" height="1" fill="#26303b"/><rect x="12" y="32" width="1" height="1" fill="#26303b"/><rect x="13" y="32" width="1" height="1" fill="#26303b"/><rect x="14" y="32" width="1" height="1" fill="#26303b"/><rect x="15" y="32" width="1" height="1" fill="#26303b"/><rect x="16" y="32" width="1" height="1" fill="#26303b"/><rect x="17" y="32" width="1" height="1" fill="#26303b"/><rect x="18" y="32" width="1" height="1" fill="#26303b"/><rect x="19" y="32" width="1" height="1" fill="#26303b"/><rect x="20" y="32" width="1" height="1" fill="#26303b"/><rect x="21" y="32" width="1" height="1" fill="#26303b"/><rect x="22" y="32" width="1" height="1" fill="#26303b"/><rect x="23" y="32" width="1" height="1" fill="#26303b"/><rect x="24" y="32" width="1" height="1" fill="#26303b"/><rect x="25" y="32" width="1" height="1" fill="#26303b"/><rect x="26" y="32" width="1" height="1" fill="#26303b"/><rect x="27" y="32" width="1" height="1" fill="#26303b"/><rect x="28" y="32" width="1" height="1" fill="#26303b"/><rect x="29" y="32" width="1" height="1" fill="#26303b"/></g><g class="mao-a"><rect x="3" y="22" width="1" height="1" fill="#e6b088"/><rect x="4" y="22" width="1" height="1" fill="#e6b088"/><rect x="27" y="22" width="1" height="1" fill="#e6b088"/><rect x="28" y="22" width="1" height="1" fill="#e6b088"/><rect x="3" y="23" width="1" height="1" fill="#c98f68"/><rect x="4" y="23" width="1" height="1" fill="#e6b088"/><rect x="27" y="23" width="1" height="1" fill="#e6b088"/><rect x="28" y="23" width="1" height="1" fill="#c98f68"/></g><g class="mao-b"><rect x="3" y="23" width="1" height="1" fill="#e6b088"/><rect x="4" y="23" width="1" height="1" fill="#e6b088"/><rect x="27" y="23" width="1" height="1" fill="#e6b088"/><rect x="28" y="23" width="1" height="1" fill="#e6b088"/><rect x="3" y="24" width="1" height="1" fill="#c98f68"/><rect x="4" y="24" width="1" height="1" fill="#e6b088"/><rect x="27" y="24" width="1" height="1" fill="#e6b088"/><rect x="28" y="24" width="1" height="1" fill="#c98f68"/></g></svg>
+      </div>
+    </div>
+
+    <ul class="numeros">
+      <li><b>3+</b><span lang="pt">anos desenvolvendo sistemas web e ERP/CRM</span><span lang="en">years building web and ERP/CRM systems</span></li>
+      <li><b>BHack</b><span lang="pt">palestrante em 2026</span><span lang="en">speaker in 2026</span></li>
+      <li><b>FIAP</b><span lang="pt">Tecnólogo em Defesa Cibernética</span><span lang="en">Cyber Defense degree</span></li>
+      <li><b><span lang="pt">Pós</span><span lang="en">Postgrad</span></b><span lang="pt">AppSec e DevSecOps (em andamento)</span><span lang="en">AppSec &amp; DevSecOps (in progress)</span></li>
+    </ul>
+  </section>
+
+  <!-- ================= SOBRE ================= -->
+  <section class="secao" id="sobre">
+    <p class="rotulo">01 · <span lang="pt">sobre</span><span lang="en">about</span></p>
+    <h2><span lang="pt">Segurança de aplicações, do jeito de quem desenvolve</span><span lang="en">Application security, from a developer's point of view</span></h2>
+
+    <div class="sobre">
+      <div lang="pt">
+        <p>Sou desenvolvedor Full Stack há mais de 3 anos e hoje direciono minha carreira para <strong>Application Security</strong>. Na Engage, além de construir telas, APIs e pipelines de CI/CD, faço <strong>revisão de código white box</strong> em busca de falhas como as do OWASP Top 10 e corrijo autenticação, validação de entrada e exposição de dados.</p>
+        <p>Sou tecnólogo em Defesa Cibernética pela FIAP e estou cursando pós-graduação em AppSec e DevSecOps. Gosto de explicar segurança de um jeito prático: mostrar a falha acontecendo e, logo em seguida, o código que a corrige.</p>
+      </div>
+      <div lang="en">
+        <p>I've been a Full Stack developer for 3+ years and I'm now steering my career toward <strong>Application Security</strong>. At Engage, besides building UIs, APIs and CI/CD pipelines, I do <strong>white-box code review</strong> looking for flaws like the OWASP Top 10 and fix authentication, input validation and data exposure issues.</p>
+        <p>I hold a degree in Cyber Defense from FIAP and I'm pursuing a postgraduate degree in AppSec and DevSecOps. I like to explain security in a practical way: show the flaw happening, then the code that fixes it.</p>
+      </div>
+    </div>
+
+    <div class="areas">
+      <article class="area destaque">
+        <p class="area-tag">AppSec</p>
+        <h3>Application Security</h3>
+        <p lang="pt">Revisão de código white box, OWASP Top 10 e API Security Top 10, modelagem de ameaças e Secure SDLC.</p>
+        <p lang="en">White-box code review, OWASP Top 10 and API Security Top 10, threat modeling and Secure SDLC.</p>
+      </article>
+      <article class="area">
+        <p class="area-tag">DevSecOps</p>
+        <h3><span lang="pt">Segurança no pipeline</span><span lang="en">Security in the pipeline</span></h3>
+        <p lang="pt">SAST, DAST, SCA e detecção de segredos integrados ao CI/CD: Semgrep, SonarQube, OWASP ZAP, Trivy, Gitleaks.</p>
+        <p lang="en">SAST, DAST, SCA and secret detection built into CI/CD: Semgrep, SonarQube, OWASP ZAP, Trivy, Gitleaks.</p>
+      </article>
+      <article class="area">
+        <p class="area-tag">Dev</p>
+        <h3><span lang="pt">Desenvolvimento Full Stack</span><span lang="en">Full Stack development</span></h3>
+        <p lang="pt">PHP, Node.js, React e TypeScript. APIs REST, integrações, ERP/CRM e SQL Server.</p>
+        <p lang="en">PHP, Node.js, React and TypeScript. REST APIs, integrations, ERP/CRM and SQL Server.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= PALESTRA ================= -->
+  <section class="secao" id="palestra">
+    <p class="rotulo">02 · <span lang="pt">palestra</span><span lang="en">talk</span></p>
+    <h2>
+      <span lang="pt">Sua API está segura? Do login ao acesso indevido de dados</span>
+      <span lang="en">Is your API secure? From login to unauthorized data access</span>
+    </h2>
+    <p class="evento">BHack · <span lang="pt">novembro de 2026</span><span lang="en">November 2026</span></p>
+
+    <div class="palestra">
+      <div class="palestra-texto">
+        <p lang="pt">Acompanhei a "jornada" de um usuário comum numa API de e-commerce fictícia, a <strong>VulnStore</strong>, até ele acessar dados que não eram dele. Cada etapa foi demonstrada ao vivo com o Burp Suite e seguida da correção no código.</p>
+        <p lang="en">I followed the "journey" of a regular user through a fictional e-commerce API, <strong>VulnStore</strong>, until they reached data that wasn't theirs. Each step was demonstrated live with Burp Suite, followed by the fix in the code.</p>
+
+        <ul class="falhas">
+          <li><code>API1</code> BOLA / IDOR</li>
+          <li><code>API3</code> <span lang="pt">Exposição excessiva de dados</span><span lang="en">Excessive data exposure</span></li>
+          <li><code>API3</code> Mass Assignment</li>
+          <li><code>API4</code> <span lang="pt">Falta de rate limiting</span><span lang="en">Missing rate limiting</span></li>
+          <li><code>API5</code> BFLA</li>
+        </ul>
+
+        <div class="palestra-botoes">
+          <a class="botao cheio" href="files/slides-sua-api-esta-segura-bhack-2026.pdf" target="_blank" rel="noopener"><span lang="pt">Ver slides (PDF)</span><span lang="en">View slides (PDF, PT-BR)</span></a>
+          <a class="botao" href="https://github.com/Monaacoo/VulnStore" target="_blank" rel="noopener"><span lang="pt">VulnStore no GitHub</span><span lang="en">VulnStore on GitHub</span></a>
+        </div>
+      </div>
+
+      <div class="galeria fotos">
+        <button class="foto grande" type="button" data-ampliar="img/palestra/bhack-2.webp">
+          <img src="img/palestra/bhack-2.webp" loading="lazy" width="800" height="450" data-alt-pt="Lucas apresentando a demonstração no Burp Suite na BHack" data-alt-en="Lucas presenting the Burp Suite demo at BHack" alt="Lucas apresentando a demonstração no Burp Suite na BHack">
+        </button>
+        <button class="foto" type="button" data-ampliar="img/palestra/bhack-1.webp">
+          <img src="img/palestra/bhack-1.webp" loading="lazy" width="800" height="450" data-alt-pt="Lucas no palco com o slide do estudo de caso VulnStore" data-alt-en="Lucas on stage with the VulnStore case study slide" alt="Lucas no palco com o slide do estudo de caso VulnStore">
+        </button>
+        <button class="foto" type="button" data-ampliar="img/palestra/bhack-3.webp">
+          <img src="img/palestra/bhack-3.webp" loading="lazy" width="800" height="450" data-alt-pt="Público assistindo à palestra na BHack" data-alt-en="Audience watching the talk at BHack" alt="Público assistindo à palestra na BHack">
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJETOS ================= -->
+  <section class="secao" id="projetos">
+    <p class="rotulo">03 · <span lang="pt">projetos</span><span lang="en">projects</span></p>
+    <h2><span lang="pt">Projetos</span><span lang="en">Projects</span></h2>
+
+    <!-- WorkSafe -->
+    <article class="projeto">
+      <div class="projeto-info">
+        <p class="projeto-tipo"><span lang="pt">Segurança · Conscientização</span><span lang="en">Security · Awareness</span></p>
+        <h3>WorkSafe</h3>
+        <p lang="pt">Plataforma de treinamento em segurança da informação para empresas, com gamificação. O colaborador segue uma trilha de aulas (phishing, engenharia social, IA insegura, proteção de dados/LGPD, senhas fortes, acesso remoto e ataques físicos), com vídeos e quiz em cada módulo.</p>
+        <p lang="en">Corporate security awareness training platform with gamification. Employees follow a learning path (phishing, social engineering, unsafe AI use, data protection/LGPD, strong passwords, remote access and physical attacks), with videos and a quiz in each module.</p>
+        <ul class="pontos">
+          <li lang="pt">Pontos, níveis e ranking. Por privacidade, cada pessoa só vê o próprio nome no ranking.</li>
+          <li lang="en">Points, levels and a leaderboard. For privacy, each person only sees their own name on it.</li>
+          <li lang="pt">Jogos de simulação, como a "Sala de Engenharia Social", em que a conversa muda conforme as respostas.</li>
+          <li lang="en">Simulation games, like the "Social Engineering Room", where the conversation changes based on your answers.</li>
+          <li lang="pt">Tema claro e escuro, linguagem simples para quem não é da área técnica.</li>
+          <li lang="en">Light and dark themes, plain language for non-technical users.</li>
+        </ul>
+        <ul class="stack"><li>Laravel</li><li>PHP</li><li>Blade</li><li>JavaScript</li></ul>
+      </div>
+      <div class="galeria telas">
+        <button class="foto grande" type="button" data-ampliar="img/projetos/worksafe-trilha.webp"><img src="img/projetos/worksafe-trilha.webp" loading="lazy" width="1600" height="769" data-alt-pt="WorkSafe: trilha de aulas de segurança" data-alt-en="WorkSafe: security learning path" alt="WorkSafe: trilha de aulas de segurança"></button>
+        <button class="foto" type="button" data-ampliar="img/projetos/worksafe-modulo.webp"><img src="img/projetos/worksafe-modulo.webp" loading="lazy" width="1600" height="759" data-alt-pt="WorkSafe: módulo de phishing com vídeos" data-alt-en="WorkSafe: phishing module with videos" alt="WorkSafe: módulo de phishing com vídeos"></button>
+        <button class="foto" type="button" data-ampliar="img/projetos/worksafe-engenharia-social.webp"><img src="img/projetos/worksafe-engenharia-social.webp" loading="lazy" width="1600" height="673" data-alt-pt="WorkSafe: jogo Sala de Engenharia Social" data-alt-en="WorkSafe: Social Engineering Room game" alt="WorkSafe: jogo Sala de Engenharia Social"></button>
+        <button class="foto" type="button" data-ampliar="img/projetos/worksafe-ranking.webp"><img src="img/projetos/worksafe-ranking.webp" loading="lazy" width="1600" height="652" data-alt-pt="WorkSafe: ranking com privacidade" data-alt-en="WorkSafe: privacy-friendly leaderboard" alt="WorkSafe: ranking com privacidade"></button>
+      </div>
+    </article>
+
+    <!-- SaaS de aluguéis -->
+    <article class="projeto invertido">
+      <div class="projeto-info">
+        <p class="projeto-tipo">SaaS · <span lang="pt">Gestão imobiliária</span><span lang="en">Property management</span></p>
+        <h3><span lang="pt">Gestão de Aluguéis</span><span lang="en">Rental Management</span></h3>
+        <p lang="pt">SaaS para administrar locadores, locatários, imóveis e contratos de aluguel. Cada contrato gera as faturas mês a mês, com aluguel, IPTU parcelado, condomínio, seguro fiança e taxas.</p>
+        <p lang="en">SaaS for managing landlords, tenants, properties and lease contracts. Each contract generates monthly invoices with rent, installment property tax (IPTU), condo fees, rent guarantee insurance and charges.</p>
+        <ul class="pontos">
+          <li lang="pt">Cálculo automático de multa e juros em faturas atrasadas, reajuste de aluguel e correção monetária.</li>
+          <li lang="en">Automatic late fees and interest on overdue invoices, rent adjustment and inflation correction.</li>
+          <li lang="pt">Envio de faturas ao locatário e registro de ações (logs).</li>
+          <li lang="en">Invoice delivery to tenants and an activity log.</li>
+        </ul>
+        <ul class="stack"><li>Laravel</li><li>PHP</li><li>Bootstrap</li></ul>
+        <p class="nota" lang="pt">Telas recriadas com dados fictícios para proteger os dados reais dos clientes.</p>
+        <p class="nota" lang="en">Screens recreated with fictional data to protect real customer data.</p>
+      </div>
+      <div class="galeria telas duas">
+        <button class="foto" type="button" data-ampliar="img/projetos/alugueis-dashboard.webp"><img src="img/projetos/alugueis-dashboard.webp" loading="lazy" width="1600" height="856" data-alt-pt="Gestão de Aluguéis: painel de locadores e locatários" data-alt-en="Rental Management: landlords and tenants dashboard" alt="Gestão de Aluguéis: painel de locadores e locatários"></button>
+        <button class="foto" type="button" data-ampliar="img/projetos/alugueis-ficha.webp"><img src="img/projetos/alugueis-ficha.webp" loading="lazy" width="1600" height="821" data-alt-pt="Gestão de Aluguéis: contrato com faturas mensais" data-alt-en="Rental Management: contract with monthly invoices" alt="Gestão de Aluguéis: contrato com faturas mensais"></button>
+      </div>
+    </article>
+  </section>
+
+  <!-- ================= EXPERIÊNCIA ================= -->
+  <section class="secao" id="experiencia">
+    <p class="rotulo">04 · <span lang="pt">experiência</span><span lang="en">experience</span></p>
+    <h2><span lang="pt">Experiência</span><span lang="en">Experience</span></h2>
+
+    <ol class="linha-tempo">
+      <li>
+        <p class="periodo"><span lang="pt">jun 2026 – atual</span><span lang="en">Jun 2026 – present</span></p>
+        <h3>Engage <span class="cargo"><span lang="pt">Desenvolvedor Full Stack</span><span lang="en">Full Stack Developer</span></span></h3>
+        <ul>
+          <li lang="pt">Revisão de código white box em busca de vulnerabilidades (OWASP Top 10), com correções em autenticação, validação de entrada e exposição de dados.</li>
+          <li lang="en">White-box code review for vulnerabilities (OWASP Top 10), with fixes in authentication, input validation and data exposure.</li>
+          <li lang="pt">Telas e módulos de um ERP/CRM em PHP, JavaScript e SQL Server; APIs REST, webhooks e integrações de terceiros.</li>
+          <li lang="en">Screens and modules of an ERP/CRM in PHP, JavaScript and SQL Server; REST APIs, webhooks and third-party integrations.</li>
+          <li lang="pt">Pipelines de CI/CD e refatoração de código legado para repositories e use cases.</li>
+          <li lang="en">CI/CD pipelines and refactoring of legacy code into repositories and use cases.</li>
+        </ul>
+      </li>
+      <li>
+        <p class="periodo"><span lang="pt">abr 2025 – nov 2025</span><span lang="en">Apr 2025 – Nov 2025</span></p>
+        <h3>Project Dome <span class="cargo"><span lang="pt">Desenvolvedor de Software</span><span lang="en">Software Developer</span></span></h3>
+        <ul>
+          <li lang="pt">Desenvolvimento e manutenção de soluções ERP em Oracle NetSuite (SuiteScript), com novas funcionalidades, correções e melhorias de performance.</li>
+          <li lang="en">Built and maintained ERP solutions on Oracle NetSuite (SuiteScript): new features, fixes and performance improvements.</li>
+        </ul>
+      </li>
+      <li>
+        <p class="periodo"><span lang="pt">fev 2023 – fev 2025</span><span lang="en">Feb 2023 – Feb 2025</span></p>
+        <h3>STM Brasil <span class="cargo"><span lang="pt">Desenvolvedor de Software</span><span lang="en">Software Developer</span></span></h3>
+        <ul>
+          <li lang="pt">Manutenção e evolução de aplicações web e sites corporativos, levantamento de requisitos com clientes e suporte técnico.</li>
+          <li lang="en">Maintained and evolved web applications and corporate websites, gathered requirements with clients and provided technical support.</li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ================= COMPETÊNCIAS ================= -->
+  <section class="secao" id="competencias">
+    <p class="rotulo">05 · <span lang="pt">competências</span><span lang="en">skills</span></p>
+    <h2><span lang="pt">Competências</span><span lang="en">Skills</span></h2>
+
+    <div class="competencias">
+      <div class="grupo seg">
+        <h3><span lang="pt">Segurança</span><span lang="en">Security</span></h3>
+        <dl>
+          <dt>Application Security</dt>
+          <dd><span lang="pt">Revisão de código white box, OWASP Top 10, OWASP API Security Top 10, modelagem de ameaças, Secure SDLC</span><span lang="en">White-box code review, OWASP Top 10, OWASP API Security Top 10, threat modeling, Secure SDLC</span></dd>
+          <dt>DevSecOps</dt>
+          <dd>SAST (SonarQube, Semgrep), DAST (OWASP ZAP, Burp Suite), SCA (Dependabot, Snyk, Trivy), <span lang="pt">segredos</span><span lang="en">secrets</span> (Gitleaks), containers</dd>
+          <dt><span lang="pt">Testes e análise</span><span lang="en">Testing and analysis</span></dt>
+          <dd>Burp Suite, Nmap, Wireshark, Kali Linux</dd>
+          <dt><span lang="pt">Redes e infraestrutura</span><span lang="en">Networking and infrastructure</span></dt>
+          <dd>TCP/IP, DNS, firewall, VPN, HTTPS/TLS, Nginx, <span lang="pt">hardening de Linux</span><span lang="en">Linux hardening</span></dd>
+        </dl>
+      </div>
+      <div class="grupo">
+        <h3><span lang="pt">Desenvolvimento</span><span lang="en">Development</span></h3>
+        <dl>
+          <dt>Backend</dt><dd>PHP, Node.js, Python, <span lang="pt">APIs REST</span><span lang="en">REST APIs</span>, Webhooks</dd>
+          <dt>Frontend</dt><dd>React, React Native, TypeScript, JavaScript, HTML, CSS, Tailwind, Bootstrap</dd>
+          <dt><span lang="pt">Banco de dados</span><span lang="en">Databases</span></dt><dd>SQL Server, MySQL, PostgreSQL</dd>
+          <dt>DevOps / Cloud</dt><dd>Git, GitHub Actions, CI/CD, Docker, AWS, Linux</dd>
+          <dt><span lang="pt">Arquitetura</span><span lang="en">Architecture</span></dt><dd>MVC, Repository Pattern, ERP/CRM, Oracle NetSuite</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FORMAÇÃO ================= -->
+  <section class="secao" id="formacao">
+    <p class="rotulo">06 · <span lang="pt">formação</span><span lang="en">education</span></p>
+    <h2><span lang="pt">Formação</span><span lang="en">Education</span></h2>
+
+    <ul class="formacao">
+      <li><b>CECyber</b><span lang="pt">Pós-graduação em AppSec e DevSecOps</span><span lang="en">Postgraduate degree in AppSec &amp; DevSecOps</span><small lang="pt">em andamento</small><small lang="en">in progress</small></li>
+      <li><b>FIAP</b><span lang="pt">Tecnólogo em Defesa Cibernética</span><span lang="en">Associate degree in Cyber Defense</span><small>2025 – 2026</small></li>
+      <li><b>FATEC</b><span lang="pt">Análise e Desenvolvimento de Sistemas</span><span lang="en">Systems Analysis and Development</span><small>2023 – 2024</small></li>
+      <li><b>AWS Academy</b><span>Cloud Foundations</span><small lang="pt">certificação</small><small lang="en">certification</small></li>
+    </ul>
+
+    <p class="idiomas" lang="pt"><b>Idiomas:</b> português (nativo), inglês (C1), italiano (básico) · cidadania brasileira e italiana</p>
+    <p class="idiomas" lang="en"><b>Languages:</b> Portuguese (native), English (C1), Italian (basic) · Brazilian and Italian (EU) citizen</p>
+  </section>
+
+  <!-- ================= CONTATO ================= -->
+  <section class="secao contato" id="contato">
+    <p class="rotulo">07 · <span lang="pt">contato</span><span lang="en">contact</span></p>
+    <h2><span lang="pt">Vamos conversar?</span><span lang="en">Let's talk</span></h2>
+    <p class="contato-texto" lang="pt">Estou aberto a oportunidades em Application Security, DevSecOps e Desenvolvimento Full Stack, presenciais, híbridas ou remotas.</p>
+    <p class="contato-texto" lang="en">I'm open to Application Security, DevSecOps and Full Stack Development roles, on-site, hybrid or remote.</p>
+
+    <div class="contatos">
+      <a class="contato-item" href="mailto:lucasmonacowork@gmail.com"><span class="contato-rot">E-mail</span>lucasmonacowork@gmail.com</a>
+      <a class="contato-item" href="https://linkedin.com/in/lucas-monaco-dev" target="_blank" rel="noopener"><span class="contato-rot">LinkedIn</span>in/lucas-monaco-dev</a>
+      <a class="contato-item" href="https://github.com/Monaacoo" target="_blank" rel="noopener"><span class="contato-rot">GitHub</span>Monaacoo</a>
+      <a class="contato-item" href="files/curriculo-lucas-monaco-pt.pdf" download lang="pt"><span class="contato-rot">PDF</span>Baixar currículo</a>
+      <a class="contato-item" href="files/curriculo-lucas-monaco-en.pdf" download lang="en"><span class="contato-rot">PDF</span>Download résumé</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <p>© 2026 Lucas Monaco · <span lang="pt">São Paulo, Brasil</span><span lang="en">São Paulo, Brazil</span></p>
+</footer>
+
+<!-- imagem ampliada -->
+<dialog class="ampliada" id="ampliada">
+  <button class="fechar" type="button" id="fecharAmpliada" aria-label="Fechar / Close">×</button>
+  <img id="imgAmpliada" src="" alt="">
+</dialog>
+
+</body>
+</html>
