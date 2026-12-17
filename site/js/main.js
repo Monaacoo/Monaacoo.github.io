@@ -4,9 +4,6 @@
 
 const html = document.documentElement;
 
-// ---------- Idioma (PT / EN) ----------
-// Os textos estão no HTML nas duas línguas (lang="pt" e lang="en").
-// Aqui só trocamos qual aparece, o título da aba e o texto alternativo das imagens.
 const TITULOS = {
   pt: "Lucas Monaco | Application Security & Desenvolvedor Full Stack",
   en: "Lucas Monaco | Application Security & Full Stack Developer"
@@ -27,8 +24,7 @@ function idiomaInicial() {
   try {
     const salvo = localStorage.getItem("idioma");
     if (salvo === "pt" || salvo === "en") return salvo;
-  } catch (e) { /* sem localStorage */ }
-  // primeira visita: segue o idioma do navegador
+  } catch (e) {}
   return (navigator.language || "pt").toLowerCase().startsWith("pt") ? "pt" : "en";
 }
 
@@ -37,10 +33,10 @@ aplicarIdioma(idiomaInicial());
 document.getElementById("idiomaBtn").addEventListener("click", () => {
   const novo = html.dataset.lang === "pt" ? "en" : "pt";
   aplicarIdioma(novo);
-  try { localStorage.setItem("idioma", novo); } catch (e) { /* ignora */ }
+  try { localStorage.setItem("idioma", novo); } catch (e) {}
 });
 
-// ---------- Menu do celular ----------
+//Menu do celular
 const menuBtn = document.getElementById("menuBtn");
 const nav = document.getElementById("nav");
 
@@ -56,7 +52,7 @@ nav.addEventListener("click", e => {
   }
 });
 
-// ---------- Imagem ampliada ----------
+//Imagem ampliada
 const ampliada = document.getElementById("ampliada");
 const imgAmpliada = document.getElementById("imgAmpliada");
 
@@ -71,19 +67,18 @@ document.querySelectorAll("[data-ampliar]").forEach(botao => {
 
 document.getElementById("fecharAmpliada").addEventListener("click", () => ampliada.close());
 
-// clicar fora da imagem fecha
 ampliada.addEventListener("click", e => {
   if (e.target === ampliada) ampliada.close();
 });
 
-// ---------- Terminal sendo digitado + boneco digitando ----------
+//Terminal sendo digitado + boneco digitando
 const terminalCorpo = document.getElementById("terminalCorpo");
 const boneco = document.getElementById("boneco");
 const semAnimacao = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 if (terminalCorpo && boneco && !semAnimacao) {
   const linhas = [...terminalCorpo.querySelectorAll(".ln")];
-  const INTERVALO_MS = 380;   // tempo entre uma linha e outra
+  const INTERVALO_MS = 380;
   let atual = 0;
 
   terminalCorpo.classList.add("digitando");
@@ -94,7 +89,7 @@ if (terminalCorpo && boneco && !semAnimacao) {
     atual++;
     if (atual >= linhas.length) {
       clearInterval(timer);
-      boneco.classList.remove("digitando");   // terminou: para de digitar
+      boneco.classList.remove("digitando");
     }
   }, INTERVALO_MS);
 }
